@@ -121,6 +121,8 @@ Encontrou um erro, um comando desatualizado ou quer sugerir uma melhoria? Abra u
 
 Se este eBook foi útil, deixe uma ⭐ no repositório — isso ajuda mais pessoas a encontrá-lo.
 
+**Repositório:** https://github.com/luizhenriqueamadeu/ebook_comandos_chatgpt
+
 ---
 
 <div align="center">
